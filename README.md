@@ -1,0 +1,1 @@
+# COLECT0R-CORE
